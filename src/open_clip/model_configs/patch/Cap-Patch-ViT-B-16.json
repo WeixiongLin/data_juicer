@@ -1,0 +1,20 @@
+{
+    "embed_dim": 512,
+    "cap_patch_cfg": {
+        "grid_num": 196
+    },
+    "vision_cfg": {
+        "image_size": 224,
+        "layers": 12,
+        "width": 768,
+        "patch_size": 16,
+        "output_tokens": true
+    },
+    "text_cfg": {
+        "tokenizer_kwargs": {"name": "gpt2", "proj_dim": 768},
+        "width": 512,
+        "heads": 8,
+        "layers": 12,
+        "pool_type": "none"
+    }
+}
